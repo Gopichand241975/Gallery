@@ -1,0 +1,43 @@
+body {
+  font-family: Verdana, sans-serif;
+  text-align: center;
+  background: #eee;
+  margin: 0;
+  padding: 20px;
+}
+
+h2 {
+  color: #444;
+}
+
+.big-box {
+  margin: 15px auto;
+  width: 450px;
+  height: 300px;
+  border: 2px solid #999;
+  background: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#bigPic {
+  max-width: 100%;
+  max-height: 100%;
+}
+
+.small-box {
+  margin-top: 12px;
+}
+
+.small {
+  width: 90px;
+  height: 60px;
+  margin: 4px;
+  cursor: pointer;
+  border: 2px solid #ccc;
+}
+
+.small:hover {
+  border: 2px solid green;
+}
